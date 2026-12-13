@@ -90,3 +90,9 @@ Through this project, I developed practical skills in:
 
 <img width="374" height="324" alt="Screenshot 2026-09-14 152331" src="https://github.com/user-attachments/assets/ef95309a-dd66-437e-98b6-a83872ccf2c5" />
 
+## Evidence of Website integration and testing
+[https://mybdscschool.sharepoint.com/:v:/r/sites/Section_AHR-2DIP-5-1-2026/_layouts/15/stream.aspx?id=%2Fsites%2FSection%5FAHR%2D2DIP%2D5%2D1%2D2026%2FStudent%20Work%2FSubmitted%20files%2FParth%20Parikh%2FUse%20Advanced%20Techniques%20to%20Create%20a%20Website%20o%2FWomenInIT%5Fvideo3%2Emp4&share=cQo419F6%2DnCKQ426ss6yd3t%5FEgUCkI8TTDQ%2DHODpCnjAc%2DFcFQ] 
+
+[https://mybdscschool.sharepoint.com/:v:/r/sites/Section_AHR-2DIP-5-1-2026/_layouts/15/stream.aspx?id=%2Fsites%2FSection%5FAHR%2D2DIP%2D5%2D1%2D2026%2FStudent%20Work%2FSubmitted%20files%2FParth%20Parikh%2FUse%20Advanced%20Techniques%20to%20Create%20a%20Website%20o%2FWomenInIT%5Fvideo2%2Emp4&share=cQrtSTAQH1K6RoXmqESa6aH8EgUChXtAQAaWtkHjGhpbUnu0yg]
+
+[https://mybdscschool.sharepoint.com/:v:/r/sites/Section_AHR-2DIP-5-1-2026/_layouts/15/stream.aspx?id=%2Fsites%2FSection%5FAHR%2D2DIP%2D5%2D1%2D2026%2FStudent%20Work%2FSubmitted%20files%2FParth%20Parikh%2FUse%20Advanced%20Techniques%20to%20Create%20a%20Website%20o%2FWomenInIT%5Fvideo1%2Emp4&share=cQrUoSUGcEfLTYl8QPtdR0MyEgUCGK6BBqKuH7aoUpoXmr2ECg]
